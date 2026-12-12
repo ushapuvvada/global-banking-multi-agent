@@ -1,0 +1,11 @@
+# Secrets - NEVER commit API keys to GitHub
+.streamlit/secrets.toml
+.env
+
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
